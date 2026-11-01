@@ -1,0 +1,9 @@
+{
+  "client_id": "https://raw.githubusercontent.com/saiarung27/cimd-train2/main/client-loop.json",
+  "client_name": "Train 2 Test Agent Loop",
+  "redirect_uris": ["http://127.0.0.1:8765/callback"],
+  "token_endpoint_auth_method": "none",
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "scope": "spend receipts offline_access"
+}
